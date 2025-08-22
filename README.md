@@ -31,7 +31,7 @@ This dashboard was designed to simulate real-world clinical reporting and decisi
 
 ## Author
 
-**DoreenOAbara** – Healthcare Data Analyst transitioning from clinical nursing, passionate about data-driven service improvement, dashboard design, and stakeholder reporting.
+**Doreen Olu Abara** – Junior Data Analyst transitioning from a clinical background, passionate about data-driven service improvement, dashboard design, and stakeholder reporting.
 
 ## Data Source
 
