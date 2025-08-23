@@ -1,6 +1,6 @@
 # UCI Heart Disease Dashboard
 
-A multi-stage clinical dashboard analyzing heart disease risk and demographic targeting using real-world patient data. Built in Excel using the Cleveland heart disease dataset from the UCI Machine Learning Repository, accessed via Kaggle.
+A multi-stage clinical dashboard analysing heart disease risk and demographic targeting using real-world patient data. Built in Excel using the Cleveland heart disease dataset from the UCI Machine Learning Repository, accessed via Kaggle.
 
 This project simulates clinical reporting and decision support across four analytical stages:
 1. **Demographic Overview** – Understand the patient population by age, sex, and location
@@ -14,10 +14,10 @@ This project simulates clinical reporting and decision support across four analy
 
 ### 🔍 Steps Taken
 - Aggregated patient data by age, sex, and location
-- Created bar and pie charts to visualize distribution
+- Created bar and pie charts to visualise distribution
 - Highlighted dominant demographics and geographic spread
 
-### 📊 Visualization
+### 📊 Visualisation
 ![Demographic Overview](Demographic%20Overview.png)
 
 ### 💡 Insights
@@ -33,7 +33,7 @@ This project simulates clinical reporting and decision support across four analy
 - Assigned patients to risk tiers: Susceptible, Borderline, Likely Disease
 - Used filters and slicers to explore tier distribution
 
-### 📊 Visualization
+### 📊 Visualisation
 ![Risk Stratification](Risk%20Stratification.png)
 
 ### 💡 Insights
@@ -47,9 +47,9 @@ This project simulates clinical reporting and decision support across four analy
 ### 🔍 Steps Taken
 - Isolated borderline cases for further review
 - Flagged potential missed diagnoses using scoring thresholds
-- Visualized proportion of urgent review cases
+- Visualised proportion of urgent review cases
 
-### 📊 Visualization
+### 📊 Visualisation
 ![Blind Spot Analysis](Blind%20Spot%20Analysis.png)
 
 ### 💡 Insights
@@ -65,7 +65,7 @@ This project simulates clinical reporting and decision support across four analy
 - Identified high-priority demographic groups
 - Created targeted follow-up recommendations
 
-### 📊 Visualization
+### 📊 Visualisation
 ![Demographic Targeting](Demographic%20Targeting.png)
 
 ### 💡 Insights
