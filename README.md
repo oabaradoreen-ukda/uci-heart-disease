@@ -4,7 +4,7 @@ A multi-stage clinical dashboard analysing heart disease risk and demographic ta
 
 This project simulates clinical reporting and decision support across four analytical stages:
 1. **Demographic Overview** – Understand the patient population by age, sex, and location
-2. **Risk Stratification** – Categorize patients into clinical risk tiers using scoring logic
+2. **Risk Stratification** – Categorise patients into clinical risk tiers using scoring logic
 3. **Blind Spot Analysis** – Identify borderline cases that may require urgent review
 4. **Demographic Targeting** – Highlight key groups within the urgent review subset for follow-up
 
