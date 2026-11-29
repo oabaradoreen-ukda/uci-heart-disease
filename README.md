@@ -49,6 +49,14 @@ The analysis includes demographic and clinical variables such as:
 
 The source-site field represents the **contributing database/site**, not the patient's place of residence.
 
+## Data Source
+
+This project uses the UCI Heart Disease dataset, which contains records from four contributing databases: Cleveland, Hungary, Switzerland, and VA Long Beach.
+
+The source data was used for educational portfolio analysis. Source-site labels identify the contributing database and are not treated as patient residence.
+
+Official Source: [UCI Machine Learning Repository – Heart Disease](https://archive.ics.uci.edu/dataset/45/heart+disease)
+
 ## Stage One: Dataset & Demographic Overview
 
 ### Steps Taken
@@ -138,7 +146,7 @@ This visualisation includes only records complete for the six scoring inputs **(
 - **41 records (13.7%)** were classified in the Higher analytical tier.
 - The Intermediate and Higher tiers together represented a substantial proportion of the scoreable subset, providing the basis for further analytical review in Stage Four.
 - **297 of the 299 complete records came from Cleveland**, meaning the analytical-tier distribution should be interpreted primarily as a finding from the complete Cleveland subset rather than as a balanced comparison across all four contributing source sites.
-- The analytical tiers are **project-defined categories and not clinically validated risk classifications**.
+
 
 
 ## Stage Four: Priority-Review Analysis
@@ -221,7 +229,7 @@ The project therefore demonstrates not only Excel dashboard development but also
 
 This project is an educational data-analytics portfolio exercise.
 
-The scoring framework, analytical tiers, and priority-review rules are project-defined and have **not been clinically validated**. The dashboard should not be used for diagnosis, treatment, patient triage, or any other clinical decision.
+The project-defined scoring framework has not been clinically validated and should not be used for diagnosis, treatment, patient triage, or other clinical decisions.
 
 ## Author
 
