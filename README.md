@@ -75,24 +75,31 @@ Both visualisations describe the **full dataset (n = 920)**.
 - Cleveland contributed **33.0%** of records and Hungary **31.8%**, making them the two largest contributing source sites.
 - VA Long Beach accounted for **21.7%**, while Switzerland contributed **13.4%**.
 - These results describe **dataset composition only** and should not be interpreted as differences in heart-disease risk between demographic groups or source sites.
-## Data Quality Assessment
 
-A major finding from the project was the extent of incomplete data.
+## Stage Two: Data Quality & Scoring Readiness
 
-Of the **920 total records**:
+### Steps Taken
 
-- **299 (32.5%)** contained all six variables required by the project-defined scoring framework.
-- **621 (67.5%)** were classified as **Insufficient Data** for complete scoring.
+- Reviewed the completeness of the variables required by the project-defined analytical scoring framework.
+- Assessed whether each record contained values for all six scoring inputs: age, chest-pain type, cholesterol, `oldpeak`, number of major vessels (`ca`), and `thal`.
+- Treated cholesterol values of `0` as not-measured placeholders for scoring purposes.
+- Standardised inconsistent `thal` terminology before applying the scoring logic.
+- Classified records with missing required scoring inputs as **Insufficient Data** rather than allowing missing values to contribute zero points to the analytical score.
+- Retained incomplete records for descriptive analysis while excluding them from analytical-tier calculations.
 
-Rather than treating missing variables as zero-risk values, incomplete records were excluded from the analytical-tier calculations.
+### Visualisation
 
-Additional quality checks included:
+The visualisation shows scoring readiness across the **full dataset (n = 920)**.
 
-- Standardising inconsistent `thal` terminology.
-- Treating cholesterol values of `0` as not-measured placeholders for scoring.
-- Flagging resting blood pressure values of `0` for review.
-- Retaining and flagging negative `oldpeak` values.
-- Documenting the difference between source-site information and patient location.
+![Scoring data completeness](stage-2-data-completeness.png)
+
+### Key Insights
+
+- **299 records (32.5%)** contained all six inputs required by the project-defined scoring framework.
+- **621 records (67.5%)** had insufficient data for complete scoring.
+- This meant that fewer than one-third of records could be included in the analytical-tier analysis using the defined completeness criteria.
+- Incomplete records remained valuable for describing overall dataset composition but were excluded from analytical-tier calculations.
+- The high proportion of incomplete records became a central finding of the project, demonstrating how **data completeness directly affects the scope and interpretation of downstream analysis**.
 
 ## Project-Defined Analytical Scoring
 
