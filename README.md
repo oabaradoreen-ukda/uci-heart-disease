@@ -1,89 +1,194 @@
-# UCI Heart Disease Dashboard
+# UCI Heart Disease Analytical Dashboard
 
-A multi-stage clinical dashboard analysing heart disease risk and demographic targeting using real-world patient data. Built in Excel using the Cleveland heart disease dataset from the UCI Machine Learning Repository, accessed via Kaggle.
+## Project Overview
 
-This project simulates clinical reporting and decision support across four analytical stages:
-1. **Demographic Overview** – Understand the patient population by age, sex, and location
-2. **Risk Stratification** – Categorise patients into clinical risk tiers using scoring logic
-3. **Blind Spot Analysis** – Identify borderline cases that may require urgent review
-4. **Demographic Targeting** – Highlight key groups within the urgent review subset for follow-up
+This project explores the UCI Heart Disease dataset through an Excel-based analytical dashboard, with a focus on **data quality, analytical segmentation, dashboard design, and transparent interpretation**.
 
----
+The analysis contains records from four contributing source sites:
 
-## Stage One: Demographic Overview
+- Cleveland
+- Hungary
+- Switzerland
+- VA Long Beach
 
-### 🔍 Steps Taken
-- Aggregated patient data by age, sex, and location
-- Created bar and pie charts to visualise distribution
-- Highlighted dominant demographics and geographic spread
+The project began as a risk-segmentation exercise but evolved after data-quality review identified substantial differences in completeness across the source data. Rather than treating missing clinical variables as zero-risk values, incomplete records were retained and explicitly classified as **Insufficient Data**.
 
-### 📊 Visualisation
-![Demographic Overview](Demographic%20Overview.png)
+> **Important:** This is a portfolio analytics simulation. The scoring framework and analytical tiers are project-defined, are not clinically validated, and must not be used for clinical decision-making.
 
-### 💡 Insights
-- Majority of patients are male and aged 55–74
-- Cleveland is the most represented location
+## Project Objectives
 
----
+The project aims to:
 
-## Stage Two: Risk Stratification
+1. Profile the demographic composition of the full dataset.
+2. Assess whether records contain sufficient information for the analytical scoring framework.
+3. Segment complete records using a transparent, project-defined scoring methodology.
+4. Identify cases where the analytical score differs from the source disease label and may warrant further analytical review.
+5. Demonstrate how missing data and differences in source completeness affect interpretation.
+6. Present findings through a clear, stakeholder-focused Excel dashboard.
 
-### 🔍 Steps Taken
-- Created scoring logic based on clinical variables (age, chest pain, cholesterol, etc.)
-- Assigned patients to risk tiers: Susceptible, Borderline, Likely Disease
-- Used filters and slicers to explore tier distribution
+## Dataset
 
-### 📊 Visualisation
-![Risk Stratification](Risk%20Stratification.png)
+The workbook contains **920 records** across four contributing source sites:
 
-### 💡 Insights
-- Most patients fall into the Susceptible category
-- Borderline cases represent a significant clinical gray zone
+- Cleveland: 304
+- Hungary: 293
+- Switzerland: 123
+- VA Long Beach: 200
 
----
+The analysis includes demographic and clinical variables such as:
 
-## Stage Three: Blind Spot Analysis
+- Age
+- Sex
+- Chest-pain type
+- Resting blood pressure
+- Cholesterol
+- Fasting blood sugar
+- ECG results
+- Maximum heart rate
+- Exercise-induced angina
+- ST depression (`oldpeak`)
+- Number of major vessels (`ca`)
+- Thal classification
+- Source disease label
 
-### 🔍 Steps Taken
-- Isolated borderline cases for further review
-- Flagged potential missed diagnoses using scoring thresholds
-- Visualised proportion of urgent review cases
+The source-site field represents the **contributing database/site**, not the patient's place of residence.
 
-### 📊 Visualisation
-![Blind Spot Analysis](Blind%20Spot%20Analysis.png)
+## Data Quality Assessment
 
-### 💡 Insights
-- 6.83% of borderline cases flagged for urgent review
-- Highlights diagnostic uncertainty in mid-risk patients
+A major finding from the project was the extent of incomplete data.
 
----
+Of the **920 total records**:
 
-## Stage Four: Demographic Targeting
+- **299 (32.5%)** contained all six variables required by the project-defined scoring framework.
+- **621 (67.5%)** were classified as **Insufficient Data** for complete scoring.
 
-### 🔍 Steps Taken
-- Filtered urgent review cases by age, sex, and location
-- Identified high-priority demographic groups
-- Created targeted follow-up recommendations
+Rather than treating missing variables as zero-risk values, incomplete records were excluded from the analytical-tier calculations.
 
-### 📊 Visualisation
-![Demographic Targeting](Demographic%20Targeting.png)
+Additional quality checks included:
 
-### 💡 Insights
-- Males aged 55–74 in Cleveland and VA Long Beach are high-priority
-- Enables targeted outreach and clinical follow-up
+- Standardising inconsistent `thal` terminology.
+- Treating cholesterol values of `0` as not-measured placeholders for scoring.
+- Flagging resting blood pressure values of `0` for review.
+- Retaining and flagging negative `oldpeak` values.
+- Documenting the difference between source-site information and patient location.
 
----
+## Project-Defined Analytical Scoring
 
-## Tools Used
+Six variables are used in the analytical scoring framework:
 
-- Excel (PivotTables, pivot charts, slicers and dashboards)
-- UCI Heart Disease dataset
-- Narrative design for clinical insight
+- Age
+- Chest-pain type
+- Cholesterol
+- ST depression (`oldpeak`)
+- Number of major vessels (`ca`)
+- Thal classification
+
+The resulting score is grouped into three analytical tiers:
+
+- **Lower analytical tier:** score below 8
+- **Intermediate analytical tier:** score 8–11
+- **Higher analytical tier:** score 12 or above
+
+These thresholds were created for analytical exploration and dashboard segmentation. They are **not validated clinical risk thresholds**.
+
+## Key Findings
+
+### Data Completeness
+
+Only **299 of 920 records** contained all six inputs required for the scoring framework.
+
+This became an important analytical finding in its own right, demonstrating how source-data completeness can constrain downstream analysis.
+
+### Analytical Tier Distribution
+
+Among the **299 complete records**:
+
+- **55.5%** were classified in the Lower analytical tier.
+- **30.8%** were classified in the Intermediate analytical tier.
+- **13.7%** were classified in the Higher analytical tier.
+
+### Priority-Review Analysis
+
+A project-defined priority-review flag was applied when:
+
+- The record was in the Intermediate analytical tier.
+- The analytical score was greater than 8.
+- The source disease label was `No`.
+
+**12 records (4.0% of complete records)** met this rule.
+
+This represents an **analytical disagreement requiring further review**, not evidence of a missed clinical diagnosis.
+
+## Important Source-Site Limitation
+
+Of the **299 records complete enough for scoring, 297 came from Cleveland**.
+
+Only one complete record came from Hungary and one from VA Long Beach, while none of the Switzerland records contained all six scoring inputs.
+
+For this reason, the analytical-tier findings should be interpreted primarily as findings from the **complete Cleveland subset**.
+
+The project does **not** use the tier results to make balanced comparisons between the four contributing source sites.
+
+The demographic and source-site distribution charts, however, describe all 920 records.
+
+## Dashboard
+
+The final dashboard presents:
+
+- Total records
+- Records complete for scoring
+- Records with insufficient scoring data
+- Priority-review count
+- Analytical-tier distribution
+- Priority-review proportion
+- Age-band distribution
+- Contributing source-site distribution
+
+The dashboard deliberately distinguishes between:
+
+**All-record analysis:** used for demographic and dataset composition.
+
+**Complete-record analysis:** used for analytical tiers and priority-review calculations.
+
+## Tools and Techniques
+
+**Microsoft Excel**
+
+- Structured tables
+- Data cleaning and validation
+- Conditional analytical logic
+- Data-quality flags
+- Summary calculations
+- COUNTIFS
+- Dashboard design
+- Column and pie charts
+- Percentage-based reporting
+- Analytical documentation
+
+## What I Learned
+
+This project reinforced an important lesson: **a technically successful calculation is not necessarily a reliable analytical conclusion**.
+
+Initial scoring produced results across the full dataset, but further review showed that many records were missing variables required by the scoring framework.
+
+Revisiting the methodology led to:
+
+- Stricter completeness criteria.
+- Clearer separation between source data and analytical assumptions.
+- More cautious analytical terminology.
+- Explicit documentation of limitations.
+- A dashboard that communicates both findings and uncertainty.
+
+The project therefore demonstrates not only Excel dashboard development but also **data-quality review, critical analytical reasoning, validation, and responsible interpretation**.
+
+## Disclaimer
+
+This project is an educational data-analytics portfolio exercise.
+
+The scoring framework, analytical tiers, and priority-review rules are project-defined and have **not been clinically validated**. The dashboard should not be used for diagnosis, treatment, patient triage, or any other clinical decision.
 
 ## Author
 
-**Doreen Olu Abara** – Junior Data Analyst transitioned from a clinical background, passionate about data-driven service improvement, dashboard design, and stakeholder reporting.
+**Doreen Olu Abara**
 
-## Data Source
-
-This dashboard uses the Cleveland heart disease dataset, originally donated to the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Heart+Disease) and accessed via [Kaggle](https://www.kaggle.com/datasets/cherngs/heart-disease-cleveland-uci).
+Junior Data Analyst with a clinical healthcare background and an interest in healthcare analytics, data quality, dashboard design, and stakeholder-focused reporting.
