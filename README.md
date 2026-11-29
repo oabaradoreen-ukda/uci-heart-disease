@@ -118,6 +118,30 @@ The resulting score is grouped into three analytical tiers:
 - **Intermediate analytical tier:** score 8–11
 - **Higher analytical tier:** score 12 or above
 
+## Stage Three: Analytical Tier Segmentation
+
+### Steps Taken
+
+- Applied the project-defined scoring framework only to records containing all six required scoring inputs.
+- Calculated a combined analytical score using age, chest-pain type, cholesterol, `oldpeak`, number of major vessels (`ca`), and `thal`.
+- Segmented complete records into Lower, Intermediate, and Higher analytical tiers using the documented project thresholds.
+- Kept the analytical tiers separate from the source disease label so that the project score could be evaluated as an analytical framework rather than presented as a clinical diagnosis.
+
+### Visualisation
+
+This visualisation includes only records complete for the six scoring inputs **(n = 299)**.
+
+![Stage Three analytical tier distribution](stage-3-analytical-tiers.png)
+
+### Key Insights
+
+- **166 records (55.5%)** were classified in the Lower analytical tier.
+- **92 records (30.8%)** were classified in the Intermediate analytical tier.
+- **41 records (13.7%)** were classified in the Higher analytical tier.
+- The Intermediate and Higher tiers together represented a substantial proportion of the scoreable subset, providing the basis for further analytical review in Stage Four.
+- **297 of the 299 complete records came from Cleveland**, meaning the analytical-tier distribution should be interpreted primarily as a finding from the complete Cleveland subset rather than as a balanced comparison across all four contributing source sites.
+- The analytical tiers are **project-defined categories and not clinically validated risk classifications**.
+
 These thresholds were created for analytical exploration and dashboard segmentation. They are **not validated clinical risk thresholds**.
 
 ## Key Findings
