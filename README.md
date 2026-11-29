@@ -2,29 +2,25 @@
 
 ## Project Overview
 
-This project explores the UCI Heart Disease dataset through an Excel-based analytical dashboard, with a focus on **data quality, analytical segmentation, dashboard design, and transparent interpretation**.
+This project explores the UCI Heart Disease dataset through an Excel-based analytical dashboard focused on **data quality, analytical segmentation, dashboard design, and transparent interpretation**.
 
-The analysis contains records from four contributing source sites:
+The dataset contains **920 records** from four contributing source sites: Cleveland, Hungary, Switzerland, and VA Long Beach.
 
-- Cleveland
-- Hungary
-- Switzerland
-- VA Long Beach
+The project initially began as a segmentation exercise. During validation, however, I found that only **299 records contained all six inputs required by the project-defined scoring framework**. Rather than allowing missing values to reduce analytical scores, I redesigned the workflow to separate descriptive analysis of the full dataset from scoring of complete records.
 
-The project began as a risk-segmentation exercise but evolved after data-quality review identified substantial differences in completeness across the source data. Rather than treating missing clinical variables as zero-risk values, incomplete records were retained and explicitly classified as **Insufficient Data**.
+The result is a four-stage analytical case study covering **dataset profiling → data-quality assessment → analytical segmentation → priority review**.
 
-> **Important:** This is a portfolio analytics simulation. The scoring framework and analytical tiers are project-defined, are not clinically validated, and must not be used for clinical decision-making.
+> **Important:** This is a portfolio analytics simulation. The scoring framework and analytical tiers are project-defined, have not been clinically validated, and must not be used for clinical decision-making.
+
 
 ## Project Objectives
 
 The project aims to:
 
-1. Profile the demographic composition of the full dataset.
-2. Assess whether records contain sufficient information for the analytical scoring framework.
-3. Segment complete records using a transparent, project-defined scoring methodology.
-4. Identify cases where the analytical score differs from the source disease label and may warrant further analytical review.
-5. Demonstrate how missing data and differences in source completeness affect interpretation.
-6. Present findings through a clear, stakeholder-focused Excel dashboard.
+1. Profile the demographic and source-site composition of the dataset.
+2. Assess data completeness and determine which records can support the analytical scoring framework.
+3. Apply a transparent, project-defined segmentation method to complete records.
+4. Communicate findings, uncertainty, and methodological limitations through a stakeholder-focused Excel dashboard.
 
 ## Dataset
 
@@ -118,6 +114,8 @@ The resulting score is grouped into three analytical tiers:
 - **Intermediate analytical tier:** score 8–11
 - **Higher analytical tier:** score 12 or above
 
+These thresholds were created for analytical exploration and dashboard segmentation. They are **not validated clinical risk thresholds**.
+
 ## Stage Three: Analytical Tier Segmentation
 
 ### Steps Taken
@@ -142,23 +140,6 @@ This visualisation includes only records complete for the six scoring inputs **(
 - **297 of the 299 complete records came from Cleveland**, meaning the analytical-tier distribution should be interpreted primarily as a finding from the complete Cleveland subset rather than as a balanced comparison across all four contributing source sites.
 - The analytical tiers are **project-defined categories and not clinically validated risk classifications**.
 
-These thresholds were created for analytical exploration and dashboard segmentation. They are **not validated clinical risk thresholds**.
-
-## Key Findings
-
-### Data Completeness
-
-Only **299 of 920 records** contained all six inputs required for the scoring framework.
-
-This became an important analytical finding in its own right, demonstrating how source-data completeness can constrain downstream analysis.
-
-### Analytical Tier Distribution
-
-Among the **299 complete records**:
-
-- **55.5%** were classified in the Lower analytical tier.
-- **30.8%** were classified in the Intermediate analytical tier.
-- **13.7%** were classified in the Higher analytical tier.
 
 ## Stage Four: Priority-Review Analysis
 
@@ -198,6 +179,27 @@ The completed dashboard brings the four analytical stages together in a single s
 The dashboard deliberately displays the denominator and scope of each analysis so that descriptive findings from the full dataset are not confused with analytical-tier findings from the smaller complete-record subset.
 
 ![Final UCI Heart Disease Analytical Dashboard](final-uci-heart-disease-dashboard.png)
+
+## Key Limitations
+
+- Only **299 of 920 records** met the completeness criteria for the six-variable analytical scoring framework.
+- **297 of the 299 complete records came from Cleveland**, so analytical-tier findings primarily represent the complete Cleveland subset.
+- Source-site labels identify the contributing database or site and should not be interpreted as patient residence.
+- The scoring framework and thresholds are project-defined and have not been clinically validated.
+- Priority-review flags indicate analytical disagreement under the project rules, not evidence of a missed or incorrect diagnosis.
+
+## Tools & Techniques
+
+**Microsoft Excel**
+
+- Data cleaning and validation
+- Structured tables
+- Conditional scoring logic
+- Data-quality flags
+- `COUNTIFS` and summary calculations
+- Percentage-based reporting
+- Dashboard design and data visualisation
+- Analytical documentation and audit logging
 
 ## What I Learned
 
