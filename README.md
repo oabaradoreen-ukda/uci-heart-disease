@@ -53,6 +53,28 @@ The analysis includes demographic and clinical variables such as:
 
 The source-site field represents the **contributing database/site**, not the patient's place of residence.
 
+## Stage One: Dataset & Demographic Overview
+
+### Steps Taken
+
+- Profiled all 920 records before applying the analytical scoring framework.
+- Grouped records into age bands to understand the demographic distribution.
+- Reviewed representation across the four contributing source sites: Cleveland, Hungary, Switzerland, and VA Long Beach.
+- Kept this descriptive analysis separate from the scoring analysis so records with incomplete clinical variables could still contribute to the overall dataset profile.
+
+### Visualisation
+
+Both visualisations describe the **full dataset (n = 920)**.
+
+![Stage One - Dataset and Demographic Overview](stage-1-demographic-overview.png)
+
+### Key Insights
+
+- The largest age group was **55–64 (37.5%)**, followed by **45–54 (32.0%)**.
+- Records aged **35–44 accounted for 17.1%**, while older and younger age groups represented smaller proportions of the dataset.
+- Cleveland contributed **33.0%** of records and Hungary **31.8%**, making them the two largest contributing source sites.
+- VA Long Beach accounted for **21.7%**, while Switzerland contributed **13.4%**.
+- These results describe **dataset composition only** and should not be interpreted as differences in heart-disease risk between demographic groups or source sites.
 ## Data Quality Assessment
 
 A major finding from the project was the extent of incomplete data.
