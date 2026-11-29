@@ -186,37 +186,18 @@ This visualisation includes only records complete for the six scoring inputs **(
 - The flag does **not** indicate that a diagnosis was incorrect, missed, or should be changed.
 - The analysis demonstrates how transparent rule-based logic can be used to identify records for further investigation while keeping the distinction between **analytical review and clinical judgement** explicit.
 
-The final dashboard presents:
+## Final Dashboard Overview
 
-- Total records
-- Records complete for scoring
-- Records with insufficient scoring data
-- Priority-review count
-- Analytical-tier distribution
-- Priority-review proportion
-- Age-band distribution
-- Contributing source-site distribution
+The completed dashboard brings the four analytical stages together in a single stakeholder-focused view:
 
-The dashboard deliberately distinguishes between:
+- **Dataset context:** age-band and contributing source-site distributions across all 920 records.
+- **Data quality:** 299 records complete for scoring and 621 classified as Insufficient Data.
+- **Analytical segmentation:** Lower, Intermediate, and Higher project-defined analytical tiers across the complete-record subset.
+- **Priority review:** 12 records meeting the transparent project-defined review criteria.
 
-**All-record analysis:** used for demographic and dataset composition.
+The dashboard deliberately displays the denominator and scope of each analysis so that descriptive findings from the full dataset are not confused with analytical-tier findings from the smaller complete-record subset.
 
-**Complete-record analysis:** used for analytical tiers and priority-review calculations.
-
-## Tools and Techniques
-
-**Microsoft Excel**
-
-- Structured tables
-- Data cleaning and validation
-- Conditional analytical logic
-- Data-quality flags
-- Summary calculations
-- COUNTIFS
-- Dashboard design
-- Column and pie charts
-- Percentage-based reporting
-- Analytical documentation
+![Final UCI Heart Disease Analytical Dashboard](final-uci-heart-disease-dashboard.png)
 
 ## What I Learned
 
