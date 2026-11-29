@@ -160,31 +160,31 @@ Among the **299 complete records**:
 - **30.8%** were classified in the Intermediate analytical tier.
 - **13.7%** were classified in the Higher analytical tier.
 
-### Priority-Review Analysis
+## Stage Four: Priority-Review Analysis
 
-A project-defined priority-review flag was applied when:
+### Steps Taken
 
-- The record was in the Intermediate analytical tier.
-- The analytical score was greater than 8.
-- The source disease label was `No`.
+- Focused the review on records complete for all six scoring inputs.
+- Examined records within the Intermediate analytical tier for disagreement between the project-defined analytical score and the source disease label.
+- Applied a transparent priority-review rule to records where:
+  - the analytical tier was Intermediate;
+  - the analytical score was greater than 8; and
+  - the source disease label was `No`.
+- Used the flag to identify records warranting further **analytical review**, rather than treating disagreement as evidence of a clinical error or missed diagnosis.
 
-**12 records (4.0% of complete records)** met this rule.
+### Visualisation
 
-This represents an **analytical disagreement requiring further review**, not evidence of a missed clinical diagnosis.
+This visualisation includes only records complete for the six scoring inputs **(n = 299)**.
 
-## Important Source-Site Limitation
+![Priority-Review Analysis](stage-4-priority-review.png)
 
-Of the **299 records complete enough for scoring, 297 came from Cleveland**.
+### Key Insights
 
-Only one complete record came from Hungary and one from VA Long Beach, while none of the Switzerland records contained all six scoring inputs.
-
-For this reason, the analytical-tier findings should be interpreted primarily as findings from the **complete Cleveland subset**.
-
-The project does **not** use the tier results to make balanced comparisons between the four contributing source sites.
-
-The demographic and source-site distribution charts, however, describe all 920 records.
-
-## Dashboard
+- **12 records (4.0%)** met the project-defined priority-review criteria.
+- **287 records (96.0%)** were not flagged by this rule.
+- A priority-review flag indicates a disagreement between the project-defined analytical framework and the source disease label under the stated criteria.
+- The flag does **not** indicate that a diagnosis was incorrect, missed, or should be changed.
+- The analysis demonstrates how transparent rule-based logic can be used to identify records for further investigation while keeping the distinction between **analytical review and clinical judgement** explicit.
 
 The final dashboard presents:
 
