@@ -82,7 +82,7 @@ This project simulates clinical reporting and decision support across four analy
 
 ## Author
 
-**Doreen Olu Abara** – Junior Data Analyst transitioning from a clinical background, passionate about data-driven service improvement, dashboard design, and stakeholder reporting.
+**Doreen Olu Abara** – Junior Data Analyst transitioned from a clinical background, passionate about data-driven service improvement, dashboard design, and stakeholder reporting.
 
 ## Data Source
 
